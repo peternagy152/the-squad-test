@@ -26,6 +26,8 @@
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
     "react-router-dom": "^6.0.0",
+    "strapi-plugin-protected-populate": "^2.0.2",
+    "strapi-plugin-webp-converter": "^1.0.4",
     "strapi-provider-cloudflare-r2": "^0.3.0",
     "styled-components": "^6.0.0"
   },
