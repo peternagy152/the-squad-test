@@ -1,0 +1,36 @@
+{
+   "GET /api/review": {
+      "content-type": "api::review.review",
+      "fields": [
+         "tagline",
+         "Title",
+         "trip_advisor_title",
+         "total_review",
+         "total_count",
+         "button_title",
+         "button_link"
+      ],
+      "populate": {
+         "clients": {
+            "populate": {
+               "avatar": {
+                  "fields": [
+                     "name",
+                     "alternativeText",
+                     "width",
+                     "height",
+                     "url"
+                  ]
+               }
+            },
+            "fields": [
+               "name",
+               "date",
+               "rate",
+               "review_title",
+               "content"
+            ]
+         }
+      }
+   }
+}

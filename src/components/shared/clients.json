@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_shared_clients",
+  "info": {
+    "displayName": "clients",
+    "icon": "rocket"
+  },
+  "options": {},
+  "attributes": {
+    "avatar": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "name": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string"
+    },
+    "rate": {
+      "type": "string"
+    },
+    "review_title": {
+      "type": "string"
+    },
+    "content": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

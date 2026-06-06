@@ -1,0 +1,45 @@
+{
+  "kind": "singleType",
+  "collectionName": "reviews",
+  "info": {
+    "singularName": "review",
+    "pluralName": "reviews",
+    "displayName": "Review"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": false
+    }
+  },
+  "attributes": {
+    "tagline": {
+      "type": "string"
+    },
+    "Title": {
+      "type": "blocks"
+    },
+    "trip_advisor_title": {
+      "type": "string"
+    },
+    "total_review": {
+      "type": "string"
+    },
+    "total_count": {
+      "type": "string"
+    },
+    "button_title": {
+      "type": "string"
+    },
+    "button_link": {
+      "type": "string"
+    },
+    "clients": {
+      "type": "component",
+      "component": "shared.clients",
+      "repeatable": true
+    }
+  }
+}
